@@ -11,8 +11,10 @@ public class Start1 extends javax.swing.JFrame {
                     try {
                         jProgressBar1.setValue(i);
                         Thread.sleep(50);
-                        if(jProgressBar1.getString().equals("100%"))
+                        if(jProgressBar1.getString().equals("100%")) {
                             new SignIn().setVisible(true);
+                            dispose();
+                        }
                         if(jProgressBar1.getString().equals("50%")){
                             jLabel2.setText("Loading Modules.....");
                             

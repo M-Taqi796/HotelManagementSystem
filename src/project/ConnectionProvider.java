@@ -15,14 +15,14 @@ import java.util.logging.Logger;
  * @author Sudhir Kushwaha
  */
 public class ConnectionProvider {
-    public static Connection getCon(){
+    public static Connection getCon() {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
-            Connection con=DriverManager.getConnection("jdbc:mysql://localhost:3306/hotel","root","Sudhir@123");
+            Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/hotel", "root", "");
             return con;
         } catch (SQLException | ClassNotFoundException ex) {
-            
+            ex.printStackTrace();
+            return null;
         }
-        return null;
     }
 }

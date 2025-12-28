@@ -24,6 +24,7 @@ public class Start extends javax.swing.JFrame {
                     try {
                         Thread.sleep(1000);
                         new Start1().setVisible(true);
+                        dispose();
                     } catch (InterruptedException ex) {
                 }      
             }
